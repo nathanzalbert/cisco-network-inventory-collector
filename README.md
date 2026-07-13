@@ -1,0 +1,1 @@
+# cisco-network-inventory-collector
